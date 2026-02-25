@@ -1,0 +1,191 @@
+.symptom-selector {
+    background: var(--clr-bg-card);
+    border: 1px solid var(--clr-bg-glass-border);
+    border-radius: var(--radius-lg);
+    padding: var(--space-xl);
+}
+
+.symptom-selector__header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: var(--space-lg);
+}
+
+.symptom-selector__title {
+    font-family: var(--font-display);
+    font-size: var(--fs-h3);
+    color: var(--clr-text-primary);
+}
+
+.symptom-selector__clear {
+    font-size: var(--fs-small);
+    color: var(--clr-danger);
+    font-weight: 500;
+    cursor: pointer;
+    padding: var(--space-xs) var(--space-md);
+    border-radius: var(--radius-pill);
+    border: 1px solid rgba(231, 76, 60, 0.3);
+    transition: all var(--transition-fast);
+}
+
+.symptom-selector__clear:hover {
+    background: rgba(231, 76, 60, 0.1);
+}
+
+/* Selected Symptoms */
+.symptom-selector__selected {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-sm);
+    margin-bottom: var(--space-lg);
+    padding-bottom: var(--space-lg);
+    border-bottom: 1px solid rgba(193, 167, 110, 0.1);
+}
+
+.symptom-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 16px;
+    font-size: var(--fs-small);
+    font-weight: 500;
+    border-radius: var(--radius-pill);
+    cursor: pointer;
+    transition: transform 0.15s ease, border-color var(--transition-fast), color var(--transition-fast), background var(--transition-fast);
+    background: var(--clr-bg-secondary);
+    color: var(--clr-text-secondary);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    will-change: transform;
+}
+
+.symptom-chip:hover {
+    border-color: var(--clr-gold-dim);
+    color: var(--clr-text-primary);
+    transform: scale(1.05);
+}
+
+.symptom-chip:active {
+    transform: scale(0.95);
+}
+
+.symptom-chip--active,
+.symptom-chip--selected {
+    background: linear-gradient(135deg, rgba(193, 167, 110, 0.15), rgba(193, 167, 110, 0.08));
+    color: var(--clr-gold);
+    border-color: var(--clr-gold-dim);
+}
+
+.symptom-chip__check {
+    font-size: 12px;
+    color: var(--clr-emerald-glow);
+}
+
+.symptom-chip__remove {
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--clr-gold-dim);
+    margin-left: 2px;
+    line-height: 1;
+}
+
+/* Search */
+.symptom-selector__search {
+    position: relative;
+    margin-bottom: var(--space-lg);
+}
+
+.symptom-selector__search-icon {
+    position: absolute;
+    left: 16px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--clr-text-muted);
+}
+
+.symptom-selector__search-input {
+    width: 100%;
+    padding: 14px 16px 14px 44px;
+    background: var(--clr-bg-secondary);
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    border-radius: var(--radius-md);
+    color: var(--clr-text-primary);
+    font-size: var(--fs-body);
+    transition: border-color var(--transition-fast);
+}
+
+.symptom-selector__search-input::placeholder {
+    color: var(--clr-text-muted);
+}
+
+.symptom-selector__search-input:focus {
+    border-color: var(--clr-gold-dim);
+    outline: none;
+}
+
+/* Category tabs */
+.symptom-selector__categories {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-sm);
+    margin-bottom: var(--space-lg);
+}
+
+.symptom-selector__category {
+    padding: 6px 14px;
+    font-size: var(--fs-xs);
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    border-radius: var(--radius-pill);
+    color: var(--clr-text-muted);
+    background: var(--clr-bg-secondary);
+    border: 1px solid transparent;
+    cursor: pointer;
+    transition: all var(--transition-fast);
+}
+
+.symptom-selector__category:hover {
+    color: var(--clr-text-secondary);
+    border-color: rgba(255, 255, 255, 0.06);
+}
+
+.symptom-selector__category--active {
+    color: var(--clr-gold);
+    background: rgba(193, 167, 110, 0.1);
+    border-color: var(--clr-gold-dim);
+}
+
+/* Symptom List */
+.symptom-selector__list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-sm);
+    max-height: 280px;
+    overflow-y: auto;
+    padding-right: var(--space-sm);
+}
+
+.symptom-selector__empty {
+    color: var(--clr-text-muted);
+    font-size: var(--fs-small);
+    padding: var(--space-xl);
+    text-align: center;
+    width: 100%;
+}
+
+@media (max-width: 768px) {
+    .symptom-selector {
+        padding: var(--space-lg);
+    }
+
+    .symptom-selector__list {
+        max-height: 200px;
+    }
+
+    .symptom-selector__header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: var(--space-sm);
+    }
+}

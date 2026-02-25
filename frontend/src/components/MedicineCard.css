@@ -1,0 +1,146 @@
+.medicine-card {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-md);
+    padding: var(--space-xl);
+    position: relative;
+    overflow: hidden;
+}
+
+.medicine-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, var(--clr-gold-dim), var(--clr-emerald-light), transparent);
+    opacity: 0;
+    transition: opacity var(--transition-base);
+}
+
+.medicine-card:hover::before {
+    opacity: 1;
+}
+
+.medicine-card__header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+}
+
+.medicine-card__category-icon {
+    font-size: 1.8rem;
+    line-height: 1;
+}
+
+.medicine-card__badges {
+    display: flex;
+    gap: var(--space-xs);
+    flex-wrap: wrap;
+}
+
+.medicine-card__body {
+    flex: 1;
+}
+
+.medicine-card__name {
+    font-family: var(--font-display);
+    font-size: var(--fs-h3);
+    color: var(--clr-text-primary);
+    margin-bottom: 4px;
+}
+
+.medicine-card__generic {
+    font-size: var(--fs-small);
+    color: var(--clr-text-muted);
+    font-style: italic;
+    margin-bottom: var(--space-sm);
+}
+
+.medicine-card__desc {
+    font-size: var(--fs-small);
+    color: var(--clr-text-secondary);
+    line-height: 1.5;
+}
+
+/* Score bar */
+.medicine-card__score {
+    display: flex;
+    align-items: center;
+    gap: var(--space-md);
+}
+
+.medicine-card__score-bar {
+    flex: 1;
+    height: 6px;
+    background: var(--clr-bg-secondary);
+    border-radius: var(--radius-pill);
+    overflow: hidden;
+}
+
+.medicine-card__score-fill {
+    height: 100%;
+    border-radius: var(--radius-pill);
+    transition: width 0.6s ease-out;
+}
+
+.medicine-card__score-text {
+    font-size: var(--fs-small);
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+/* Matched symptoms */
+.medicine-card__matched {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex-wrap: wrap;
+}
+
+.medicine-card__matched-label {
+    font-size: var(--fs-xs);
+    color: var(--clr-text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    font-weight: 600;
+}
+
+.medicine-card__matched-tag {
+    font-size: 11px;
+    padding: 3px 8px;
+    background: rgba(52, 211, 153, 0.08);
+    color: var(--clr-emerald-glow);
+    border-radius: var(--radius-pill);
+    border: 1px solid rgba(52, 211, 153, 0.15);
+}
+
+.medicine-card__matched-more {
+    font-size: 11px;
+    color: var(--clr-text-muted);
+}
+
+/* Link */
+.medicine-card__link {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: var(--fs-small);
+    font-weight: 600;
+    color: var(--clr-gold);
+    margin-top: auto;
+    padding-top: var(--space-md);
+    border-top: 1px solid rgba(255, 255, 255, 0.04);
+    transition: gap var(--transition-fast);
+}
+
+.medicine-card__link:hover {
+    gap: 10px;
+}
+
+@media (max-width: 768px) {
+    .medicine-card {
+        padding: var(--space-lg);
+    }
+}

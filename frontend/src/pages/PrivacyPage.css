@@ -1,0 +1,102 @@
+/* ── Privacy Page ── */
+.privacy-page {
+    padding-bottom: var(--space-3xl);
+}
+
+.privacy-hero {
+    padding: var(--space-3xl) 0 var(--space-2xl);
+    border-bottom: 1px solid var(--clr-bg-glass-border);
+}
+
+.privacy-hero__content {
+    max-width: 640px;
+}
+
+.privacy-hero__badge {
+    display: inline-block;
+    padding: 4px 14px;
+    font-size: var(--fs-xs);
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--clr-gold);
+    background: rgba(193, 167, 110, 0.08);
+    border: 1px solid rgba(193, 167, 110, 0.2);
+    border-radius: var(--radius-pill);
+    margin-bottom: var(--space-lg);
+}
+
+.privacy-hero__title {
+    font-size: var(--fs-h1);
+    background: linear-gradient(135deg, var(--clr-gold), var(--clr-gold-light));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: var(--space-md);
+}
+
+.privacy-hero__subtitle {
+    font-size: 1.05rem;
+    color: var(--clr-text-secondary);
+    line-height: 1.7;
+    margin-bottom: var(--space-sm);
+}
+
+.privacy-hero__date {
+    font-size: var(--fs-xs);
+    color: var(--clr-text-muted);
+}
+
+/* Content */
+.privacy-content {
+    padding: var(--space-3xl) 0;
+}
+
+.privacy-sections {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-lg);
+}
+
+.privacy-section {
+    padding: var(--space-xl);
+}
+
+.privacy-section__header {
+    display: flex;
+    align-items: center;
+    gap: var(--space-md);
+    margin-bottom: var(--space-lg);
+}
+
+.privacy-section__icon {
+    font-size: 1.5rem;
+}
+
+.privacy-section__title {
+    font-size: var(--fs-h3);
+    color: var(--clr-gold);
+}
+
+.privacy-section__list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-md);
+    list-style: none;
+}
+
+.privacy-section__item {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--space-md);
+    color: var(--clr-text-secondary);
+    font-size: var(--fs-small);
+    line-height: 1.6;
+}
+
+.privacy-section__bullet {
+    color: var(--clr-emerald-glow);
+    font-weight: 700;
+    flex-shrink: 0;
+    margin-top: 1px;
+}
